@@ -10,14 +10,14 @@
 }
 
 :root {
-  --color-bg: #0a0a0a;
-  --color-bg-secondary: #111111;
-  --color-bg-card: #1a1a1a;
-  --color-text: #f0f0f0;
-  --color-text-muted: #888888;
+  --color-bg: #ffffff;
+  --color-bg-secondary: #f7f7f7;
+  --color-bg-card: #ffffff;
+  --color-text: #1a1a1a;
+  --color-text-muted: #666666;
   --color-accent: #9966ff;
   --color-accent-light: #b388ff;
-  --color-border: #2a2a2a;
+  --color-border: #e5e5e5;
   --color-white: #ffffff;
   --font-heading: "Helvetica Neue", "Arial", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Meiryo", sans-serif;
   --font-body: "Helvetica Neue", "Arial", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Meiryo", sans-serif;
@@ -65,7 +65,7 @@ img {
   left: 0;
   width: 100%;
   z-index: 1000;
-  background: rgba(10, 10, 10, 0.92);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--color-border);
@@ -187,8 +187,8 @@ img {
   width: 100%;
   height: 100%;
   background:
-    radial-gradient(ellipse at 20% 50%, rgba(200, 164, 90, 0.08) 0%, transparent 50%),
-    radial-gradient(ellipse at 80% 50%, rgba(200, 164, 90, 0.05) 0%, transparent 50%);
+    radial-gradient(ellipse at 20% 50%, rgba(153, 102, 255, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 50%, rgba(153, 102, 255, 0.05) 0%, transparent 50%);
   pointer-events: none;
 }
 
@@ -323,7 +323,7 @@ img {
   font-size: clamp(1.8rem, 3vw, 2.5rem);
   font-weight: 700;
   letter-spacing: 0.1em;
-  color: var(--color-white);
+  color: var(--color-text);
   margin-bottom: 1rem;
 }
 
@@ -363,14 +363,16 @@ img {
 
 .about-image {
   aspect-ratio: 4 / 3;
-  background: var(--color-bg-card);
+  background: var(--color-bg-secondary);
   border: 1px solid var(--color-border);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--color-text-muted);
-  font-size: 0.85rem;
-  letter-spacing: 0.1em;
+  overflow: hidden;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 /* ========================================
@@ -411,7 +413,7 @@ img {
   font-size: 1rem;
   font-weight: 600;
   letter-spacing: 0.05em;
-  color: var(--color-white);
+  color: var(--color-text);
   margin-bottom: 1rem;
 }
 
@@ -456,7 +458,7 @@ img {
 .work-card h3 {
   font-size: 1.15rem;
   font-weight: 600;
-  color: var(--color-white);
+  color: var(--color-text);
   margin-bottom: 0.5rem;
 }
 
@@ -622,20 +624,23 @@ img {
 
 .creator-photo {
   aspect-ratio: 3 / 4;
-  background: var(--color-bg-card);
+  background: var(--color-bg-secondary);
   border: 1px solid var(--color-border);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--color-text-muted);
-  font-size: 0.85rem;
+  overflow: hidden;
+}
+
+.creator-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .creator-info h2 {
   font-size: 1.5rem;
   font-weight: 700;
   letter-spacing: 0.05em;
-  color: var(--color-white);
+  color: var(--color-text);
   margin-bottom: 0.25rem;
 }
 
@@ -817,7 +822,7 @@ img {
     top: 60px;
     left: 0;
     width: 100%;
-    background: rgba(10, 10, 10, 0.98);
+    background: rgba(255, 255, 255, 0.98);
     flex-direction: column;
     align-items: center;
     gap: 0;
